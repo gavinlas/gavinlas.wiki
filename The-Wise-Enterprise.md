@@ -1,4 +1,5 @@
-- System thinking
+System thinking
+
 	- Synthesis vs Analysis 
 		- Synthesis - understand a component of a system through the context of its relationships within the whole system aka holism
 		- Analysis - understand a system by breaking it down to its constituent components aka Reductionism
@@ -38,6 +39,5 @@
 		- You can have your cake and eat it too – but not all at once
 		- Dividing an elephant in half does not produce two small elephants
 		- There is no blame
-- Emotional Intelligence
-	- 
-	  
+
+Emotional Intelligence
