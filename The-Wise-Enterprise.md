@@ -1,0 +1,43 @@
+- System thinking
+	- Synthesis vs Analysis 
+		- Synthesis - understand a component of a system through the context of its relationships within the whole system aka holism
+		- Analysis - understand a system by breaking it down to its constituent components aka Reductionism
+	- Tools
+		- Value stream mapping (VSM)
+			- Set of steps within a process that delivers value 
+			- Starts with a trigger and ends with a value being delivered
+			- Include
+				- Actions
+				- People
+				- Delays
+				- Delivered value
+		- Causal loop modelling
+			- Concepts
+				- Elements / Variables / Factors in a system
+				- Relationship
+				- Effect (+ or -)
+			- Effect
+				- +ve is direct
+				- -ve is inverse
+			- Loop
+				- -ve loop is balanced or negative feedback loop
+				- +ve loop is reinforced or positive loop
+			- Process
+				- Abstract our system in a model
+				- Poke that model with a stick from various directions to see how it reacts
+				- Get closer to the truth - “All models are wrong, but some are useful”
+	- 11 laws
+		- Today’s problems come from yesterday’s “solutions”
+		- The harder you push, the harder the system pushes back
+		- Behaviour grows better before it grows worse
+		- The easy way out usually leads back in
+		- The cure can be worse than the disease
+		- Faster is slower
+		- Cause and effect are not closely related in time and space
+		- Small changes can produce big results – but the areas of highest leverage are often the least obvious
+		- You can have your cake and eat it too – but not all at once
+		- Dividing an elephant in half does not produce two small elephants
+		- There is no blame
+- Emotional Intelligence
+	- 
+	  
